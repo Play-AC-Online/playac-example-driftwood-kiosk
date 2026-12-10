@@ -1,0 +1,25 @@
+{
+  "stills": [
+    {
+      "file": "kiosk.webp",
+      "caption": "The Driftwood Kiosk standing in town: its own model, a thatched roof over plank walls, on an acre of its own."
+    },
+    {
+      "file": "room.webp",
+      "caption": "Inside the kiosk's room, Anchovy keeps the counter between 8:00 and 20:00, the building's hours."
+    },
+    {
+      "file": "offer.webp",
+      "caption": "Talking to Anchovy runs the mod's keeper_talked script: a greeting, then a choice of tea for 50 Bells, a coconut for 600 or just looking."
+    },
+    {
+      "file": "tea.webp",
+      "caption": "Tea chosen: cmd.sell takes 50 Bells from the player's funds and Anchovy serves a cup of seaside tea."
+    }
+  ],
+  "film": {
+    "file": "film.mp4",
+    "poster": "film.webp",
+    "caption": "A walk up to the kiosk and in at its door, then a talk with Anchovy at the counter and a cup of tea bought for 50 Bells."
+  }
+}
